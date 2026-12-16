@@ -26,7 +26,7 @@
 - [x] Gerar as versões do **Gemma 2 2B** (`Q8_0`, `Q5_K_M`, `Q4_K_M`, `Q3_K_M`, `Q2_K`) via `llama-quantize` (`b13358`) a partir do mesmo modelo base (`F16` — `4,88 GB`)
 - [x] Registrar o tamanho real (MB/GB e % de redução) e validar carregamento local no `llama.cpp` (6/6 arquivos OK)
 - [ ] Testar carregamento de cada versão no aparelho móvel e preencher a coluna `Carregou no Aparelho?`
-- [ ] Subir os arquivos `.gguf` por nível (Google Drive / Hugging Face) e preencher os links na aba `B2 - Tamanho e Carregamento`
+- [x] Subir os arquivos `.gguf` por nível no [Google Drive](https://drive.google.com/drive/folders/1B_bZORqyA38Lumgd9B9Z3koJOtF9GGxr?usp=sharing) e vincular na aba `B2 - Tamanho e Carregamento`
 - [ ] Ajudar B1 (Filipe) na medição compartilhada do Gemma 2 2B (modelo exemplo)
 
 ### Etapa 3 — Cruzamento Conjunto
