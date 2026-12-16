@@ -4,3 +4,4 @@ desktop.ini
 ~$*.xlsx
 ~$*.docx
 *.tmp
+*.gguf

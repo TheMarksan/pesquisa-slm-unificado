@@ -15,11 +15,24 @@
 ---
 
 ## Checklist — B2: Quantização (Marcos)
+
+### Etapa 1 — Levantamento e Organização (27/11 e 02/12)
 - [x] Enxugar base de artigos de B2 para 4 artigos 100% *open-access* (`B2-A1` a `B2-A4`)
 - [x] Salvar PDFs completos de B2 em `b2_quantizacao/artigos/`
 - [x] Preencher abas de B2 na planilha única (artigos, 7 métricas priorizadas e tabela de frequência do `llama.cpp`)
+
+### Etapa 2 — Execução Prática: Gemma 2 2B (Prazo 11/12)
+- [x] Preparar script de quantização (`b2_quantizacao/quantizar_gemma2_2b.ps1`) e aba `B2 - Tamanho e Carregamento` na planilha
+- [ ] Gerar as versões do **Gemma 2 2B** (`Q8_0`, `Q5_K_M`, `Q4_K_M`, `Q3_K_M`, `Q2_K`) via `llama-quantize` a partir do mesmo modelo base (`F16`)
+- [ ] Registrar o tamanho real (MB/GB e % de redução) e testar se cada versão carrega no aparelho
+- [ ] Subir os arquivos `.gguf` por nível (Google Drive / Hugging Face) e preencher os links na aba `B2 - Tamanho e Carregamento`
+- [ ] Ajudar B1 (Filipe) na medição compartilhada do Gemma 2 2B (modelo exemplo)
+
+### Etapa 3 — Cruzamento Conjunto
 - [ ] Cruzar B2 com o ranking de até 10 modelos do Filipe (`Cruzamento B1 x B2`)
 - [ ] Revisar `Cenários de Uso` junto com Filipe
+
+---
 
 ## Checklist — B1: Modelos Comparados (Filipe)
 - [ ] Salvar PDFs de B1 em `b1_modelos/artigos/` e adicionar na aba `Artigos (Acesso Aberto)`
@@ -30,4 +43,5 @@
 
 ## Notas Rápidas (B2)
 - **`Q4_K_M`** aparece em 100% dos estudos *open-access* específicos de `llama.cpp`/GGUF (`B2-A2`, `B2-A3`, `B2-A4`), reduzindo ~70% do tamanho vs. `FP16` com perda mínima.
-- **Escada priorizada para testes:** `Q4_K_M` (principal), `Q8_0` (referência quase sem perda), `Q5_K_M` (alta fidelidade), `Q3_K_M` e `Q2_K` (limite de degradação), além de `FP16` quando couber no hardware.
+- **Escada priorizada para o Gemma 2 2B:** `F16` (base), `Q8_0` (referência quase sem perda), `Q5_K_M` (alta fidelidade), `Q4_K_M` (principal), `Q3_K_M` e `Q2_K` (limite de degradação).
+- **Arquivos `.gguf`:** ignorados no `.gitignore` para não sobrecarregar o Git; armazenar no Google Drive institucional ou Hugging Face e colar os links na planilha.
