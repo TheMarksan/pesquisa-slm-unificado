@@ -1,6 +1,6 @@
 # Acompanhamento da Pesquisa (B1 e B2)
 
-- **Planilha geral:** [consolidado/planilha_unificada_B1_B2.xlsx](../consolidado/planilha_unificada_B1_B2.xlsx)
+- **Planilha geral (Google Sheets — e-mail institucional):** [Abrir planilha unificada](https://docs.google.com/spreadsheets/d/1W1R1ykZYDRNlO5wLQt4SGkid2ol_-sCu-slEy5YrcDQ/edit?usp=sharing) ([cópia local `.xlsx`](../consolidado/planilha_unificada_B1_B2.xlsx))
 - **Início B1 (Filipe):** 16/11/2026 | **Início B2 (Marcos):** 23/11/2026
 
 ---
