@@ -23,8 +23,9 @@
 
 ### Etapa 2 — Execução Prática: Gemma 2 2B (Prazo 11/12)
 - [x] Preparar script de quantização (`b2_quantizacao/quantizar_gemma2_2b.ps1`) e aba `B2 - Tamanho e Carregamento` na planilha
-- [ ] Gerar as versões do **Gemma 2 2B** (`Q8_0`, `Q5_K_M`, `Q4_K_M`, `Q3_K_M`, `Q2_K`) via `llama-quantize` a partir do mesmo modelo base (`F16`)
-- [ ] Registrar o tamanho real (MB/GB e % de redução) e testar se cada versão carrega no aparelho
+- [x] Gerar as versões do **Gemma 2 2B** (`Q8_0`, `Q5_K_M`, `Q4_K_M`, `Q3_K_M`, `Q2_K`) via `llama-quantize` (`b13358`) a partir do mesmo modelo base (`F16` — `4,88 GB`)
+- [x] Registrar o tamanho real (MB/GB e % de redução) e validar carregamento local no `llama.cpp` (6/6 arquivos OK)
+- [ ] Testar carregamento de cada versão no aparelho móvel e preencher a coluna `Carregou no Aparelho?`
 - [ ] Subir os arquivos `.gguf` por nível (Google Drive / Hugging Face) e preencher os links na aba `B2 - Tamanho e Carregamento`
 - [ ] Ajudar B1 (Filipe) na medição compartilhada do Gemma 2 2B (modelo exemplo)
 
