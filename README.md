@@ -1,45 +1,26 @@
 # Pesquisa Unificada — SLMs (B1) e Quantização `llama.cpp` (B2)
 
-Repositório unificado para organizar o trabalho conjunto de **Filipe (B1 — Modelos comparados)** e **Marcos (B2 — Quantização)**, estruturado após o alinhamento de **02/12/2026** para evitar conflitos de edição e centralizar o cruzamento B1 × B2.
+Repositório unificado de **Filipe (B1 — Modelos comparados)** e **Marcos (B2 — Quantização)**, estruturado conforme o alinhamento de **02/12/2026**.
 
-## Divisão de Responsabilidades
-| Área | Responsável | Pasta Principal | Foco |
-|---|---|---|---|
-| **B1** | Filipe | `b1_modelos/` | Critérios priorizados de seleção de SLM e ranking de até 10 modelos *open-weights* |
-| **B2** | Marcos | `b2_quantizacao/` | Níveis de quantização do `llama.cpp`/GGUF, métricas priorizadas e resultados |
-| **Consolidado** | Filipe e Marcos | `consolidado/` | Cruzamento B1 × B2, cenários de uso e planilha única `.xlsx` |
-| **Acompanhamento** | Filipe e Marcos | `tasks/` | Atas de reunião e checklists semanais |
-
-## Decisões de Escopo (Reunião 02/12/2026)
-- **Apenas modelos abertos (*open-weights*):** modelos fechados foram descartados por custos e limitações.
-- **Apenas artigos acessíveis (*open-access*):** artigos com paywall no IEEE foram removidos da base principal para garantir acesso integral aos PDFs (7 artigos *open-access* mantidos: arXiv, ACL/EMNLP, ICML/arXiv e MDPI).
-- **Foco em execução local / dispositivos móveis e uso educacional:** priorização de memória, latência, compatibilidade GGUF (`llama.cpp`) e benchmarks de raciocínio/geração de questões.
+## Acesso Rápido
+- **Planilha geral (única):** [consolidado/planilha_unificada_B1_B2.xlsx](consolidado/planilha_unificada_B1_B2.xlsx)
+- **Acompanhamento, ata e notas:** [tasks/acompanhamento.md](tasks/acompanhamento.md)
 
 ## Estrutura do Repositório
 ```text
 pesquisa-slm-unificado/
 ├── b1_modelos/
-│   ├── artigos/                     # PDFs dos artigos de B1
-│   ├── criterios_priorizados.csv    # 6 critérios enxutos e priorizados (P1–P6)
-│   └── ranking_10_modelos.csv       # Ranking preliminar de 10 SLMs open-weights
+│   └── artigos/                          # PDFs dos artigos de B1 (Filipe)
 ├── b2_quantizacao/
-│   ├── artigos/                     # PDFs dos artigos de B2
-│   ├── metricas_priorizadas.csv     # 6 métricas essenciais (M1–M6)
-│   └── frequencia_quantizacao.csv   # Frequência dos níveis llama.cpp na literatura
+│   └── artigos/                          # PDFs dos artigos de B2 (Marcos)
 ├── consolidado/
-│   ├── planilha_unificada_B1_B2.xlsx # Planilha única com 7 abas prontas e links clicáveis
-│   ├── artigos_open_access.csv       # Base enxuta de 7 artigos open-access (A1–A7)
-│   ├── cruzamento_b1_b2.csv          # Matriz 10 modelos × níveis de quantização
-│   ├── cenarios_de_uso.csv           # Cenários práticos (mobile, notebook, GPU, educacional)
-│   └── notas.md                      # Síntese, decisões de enxugamento e próximos passos
+│   └── planilha_unificada_B1_B2.xlsx     # Planilha geral (7 abas: B2 preenchida; B1 e cruzamento prontos)
 ├── tasks/
-│   ├── ata_2026_12_02.md
-│   ├── B1_filipe.md
-│   └── B2_marcos.md
+│   └── acompanhamento.md                 # Ata de 02/12, checklists (B1/B2) e notas
 └── README.md
 ```
 
-## Fluxo sem Conflitos no Git
-- Filipe edita em `b1_modelos/` (branch sugerida: `b1-filipe`).
-- Marcos edita em `b2_quantizacao/` (branch sugerida: `b2-marcos`).
-- Alterações em `consolidado/` e `tasks/` são integradas na `main`/`master` após revisão conjunta.
+## Divisão para Evitar Conflitos
+- **Filipe (B1):** salva PDFs em `b1_modelos/artigos/` e preenche as abas de B1 na planilha.
+- **Marcos (B2):** mantém os PDFs em `b2_quantizacao/artigos/` e as abas de B2 na planilha.
+- **Consolidado:** cruzamento B1 × B2 e cenários de uso revisados em conjunto na planilha única.

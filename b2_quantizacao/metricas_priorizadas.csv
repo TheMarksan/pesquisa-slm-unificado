@@ -1,8 +1,0 @@
-ID,Prioridade,Categoria,Métrica,Unidade / Escala,Ferramenta / Benchmark,Referências (B2)
-M1,Alta,Qualidade em tarefas,Acurácia / Exact Match,% (maior é melhor),"MMLU, GSM8K, ARC, HellaSwag, IFEval","B2-A1, B2-A2, B2-A3"
-M2,Alta,Qualidade estatística,Perplexidade (PPL),Valor numérico (menor é melhor),"WikiText-2, llama-perplexity","B2-A2"
-M3,Alta,Recursos,Uso de memória (RAM/VRAM + KV cache),GB ou MiB (menor é melhor),"Monitoramento de processo / GPU","B2-A1, B2-A2"
-M4,Alta,Armazenamento,Tamanho do arquivo .gguf e compressão,GB/MiB e % redução vs FP16,"Arquivo .gguf","B2-A2"
-M5,Alta,Velocidade,Throughput de geração (Decode),tokens/s (maior é melhor),"llama-bench","B2-A1, B2-A2"
-M6,Média,Velocidade,Latência inicial (Prefill / TTFT),ms ou tokens/s,"llama-bench","B2-A1, B2-A2"
-M7,Média,Qualidade multilíngue,Retenção de desempenho cross-lingual,% / score,"Benchmarks multilíngues","B2-A4"

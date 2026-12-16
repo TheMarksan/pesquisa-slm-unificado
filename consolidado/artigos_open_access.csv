@@ -1,6 +1,0 @@
-ID,Bloco,Autor e Ano,Título,Base / Fonte,Acesso,Link Direto,Níveis de Quantização,Métricas Principais
-B2-A1,B2 (e B1/Edge),"Lu et al. (2025)","Demystifying Small Language Models for Edge Deployment (preprint: Small Language Models: Survey, Measurements, and Insights)","ACL 2025 / arXiv","Acesso Aberto","https://arxiv.org/abs/2409.15790","4-bit, 8-bit (GGUF / edge PTQ)","MMLU, ARC, HellaSwag, GSM8K, Memória + KV cache, TTFT, Latência (ms/tok)"
-B2-A2,B2,"Kurt (2026)","Which Quantization Should I Use? A Unified Evaluation of llama.cpp Quantization on Llama-3.1-8B-Instruct","arXiv","Acesso Aberto","https://arxiv.org/abs/2601.14277","13 níveis: FP16, Q8_0, Q6_K, Q5_K_M, Q5_0, Q4_K_M, Q4_0, Q3_K_M, Q2_K","Perplexidade (WikiText-2), MMLU, GSM8K, HellaSwag, IFEval, TruthfulQA, Tamanho (MiB), Throughput CPU"
-B2-A3,B2,"Egashira et al. (2025)","Mind the Gap: A Practical Attack on GGUF Quantization","ICML 2025 / arXiv","Acesso Aberto","https://arxiv.org/abs/2505.23786","FP16, Q4_K_M e K-quants GGUF","MMLU (retenção de utilidade), alinhamento/segurança"
-B2-A4,B2,"Borgersen & Goodwin (2025)","English K_Quantization of LLMs Does Not Disproportionately Diminish Multilingual Performance","arXiv","Acesso Aberto","https://arxiv.org/abs/2503.03592","FP16, Q4_K_M e K-quants com imatrix","Qualidade de geração e retenção multilíngue"
-B1-A1,B1 (A preencher),,,,,,,
