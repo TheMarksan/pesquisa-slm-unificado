@@ -1,4 +1,4 @@
-Rank_B1,Modelo,Parametros,Tam_FP16_GB,Tam_Q8_0_GB,Tam_Q5_K_M_GB,Tam_Q4_K_M_GB,Tam_Q3_K_M_GB,Quantizacao_Recomendada_B2,Viabilidade_Hardware,Observacoes
+Posição (B1),Modelo,Parâmetros,FP16 (GB),Q8_0 (GB),Q5_K_M (GB),Q4_K_M (GB),Q3_K_M (GB),Quantização Recomendada (B2),Viabilidade no Hardware,Observações
 1,,,,,,,,,,
 2,,,,,,,,,,
 3,,,,,,,,,,
