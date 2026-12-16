@@ -1,11 +1,11 @@
-Rank,Modelo,Familia,Parametros,Licenca_P1,GGUF_P2,Memoria_Q4_K_M_GB_P4,Perfil_Hardware,Foco_Destaque_P5,Observacoes
-1,Qwen 2.5 3B Instruct,Alibaba,3B,Apache 2.0,Sim,~2.0 GB,Mobile / Notebook,"Forte em MMLU, GSM8K, PT-BR e instrucao","Excelente equilibrio geral na faixa 3B"
-2,Llama 3.2 3B Instruct,Meta,3B,Llama 3.2,Sim,~2.0 GB,Mobile / Notebook,"Forte em instrucao e uso on-device (A1, A6)","Referencia da Meta para dispositivos locais"
-3,Phi-3.5 Mini Instruct,Microsoft,3.8B,MIT,Sim,~2.3 GB,Mobile / Notebook,"Muito forte em raciocinio logico e educacao","Evolucao direta do Phi-2 com licenca MIT"
-4,Gemma 2 2B IT,Google,2B,Gemma,Sim,~1.6 GB,Mobile / Edge,"Alto desempenho para porte 2B (A1)","Citado na reuniao de 02/12; leve para mobile"
-5,Qwen 2.5 7B Instruct,Alibaba,7B,Apache 2.0,Sim,~4.5 GB,Notebook / GPU 8GB,"Excelente qualidade em raciocinio, codigo e PT-BR","Melhor opcao 7B aberta para tarefas complexas"
-6,Llama 3.1 8B Instruct,Meta,8B,Llama 3.1,Sim,~4.7 GB,Notebook / GPU 8GB,"Modelo base do estudo unificado llama.cpp (A5)","Otima linha de base para validar B2"
-7,Phi-2,Microsoft,2.7B,MIT,Sim,~1.7 GB,Mobile / Edge,"Treinado com dados sinteticos educacionais (textbooks)","Explicitamente citado por Filipe/Mateus em 02/12"
-8,SmolLM2 1.7B Instruct,HuggingFace,1.7B,Apache 2.0,Sim,~1.1 GB,Mobile / Edge restrito,"Ultra-leve para hardware muito limitado (A1)","Ideal para testar limite inferior de memoria"
-9,Llama 3.2 1B Instruct,Meta,1B,Llama 3.2,Sim,~0.8 GB,Mobile / Edge restrito,"Baixissima latencia e memoria minima","Candidato extremo para smartphones basicos"
-10,Gemma 2 9B IT,Google,9B,Gemma,Sim,~5.4 GB,GPU 8GB / Desktop 16GB,"Alta qualidade geral como teto superior","Limite superior de comparacao local"
+Rank,Modelo,Familia,Parametros,Licenca,Suporte_GGUF,Memoria_Estimada_GB,Perfil_Hardware,Observacoes
+1,,,,,,,,
+2,,,,,,,,
+3,,,,,,,,
+4,,,,,,,,
+5,,,,,,,,
+6,,,,,,,,
+7,,,,,,,,
+8,,,,,,,,
+9,,,,,,,,
+10,,,,,,,,
