@@ -1,0 +1,7 @@
+ID,Prioridade,Criterio,Regra_de_Corte,Justificativa_Reuniao_02_12,Referencias_OpenAccess
+P1,Obrigatorio,Pesos abertos (open-weights) e licenca permissiva,"Apache 2.0, MIT, Llama Community ou Gemma (modelos fechados descartados)","Decisao do grupo: nao priorizar modelos fechados por custos e limitacoes","A1, A3"
+P2,Obrigatorio,Compatibilidade GGUF / llama.cpp,"Suporte oficial ou conversao estavel para GGUF","Viabiliza execucao local, mobile/edge e testes de quantizacao (B2)","A1, A5, A6"
+P3,Alta,Faixa de parametros (SLM),"1B a 8B parametros (foco <= 4B para mobile/edge e ate 8B para notebook/desktop)","Permite rodar localmente sem depender de nuvem","A1, A4"
+P4,Alta,Pegada de memoria (RAM/VRAM + KV cache),"Caber em <= 4 GB (mobile) ou <= 8 GB (notebook/GPU) em Q4_K_M","Principal gargalo pratico em dispositivos moveis e hardware comum","A1, A2, A5"
+P5,Alta,Desempenho em benchmarks e raciocinio/educacao,"Bons resultados em MMLU, GSM8K, ARC, HellaSwag e geracao de questoes","Garante qualidade util para tarefas educacionais e gerais","A1, A2, A3, A4, A5"
+P6,Media,Latencia (TTFT) e velocidade de geracao,"Throughput (tokens/s) e TTFT viaveis para interacao local","Determina usabilidade em dispositivos moveis e locais","A1, A2, A5"

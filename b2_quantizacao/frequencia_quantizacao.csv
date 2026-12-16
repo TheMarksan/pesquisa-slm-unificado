@@ -1,0 +1,10 @@
+Prioridade_Experimento,Nivel_Quantizacao,Bits_Por_Peso_Aprox,Tipo,Artigos_OpenAccess_B2,Frequencia_n_de_3,Frequencia_Pct,Papel_no_Experimento
+1 (Principal),Q4_K_M,~4.89,K-quant (4-bit medio),"A5, A6, A7",3,100%,"Nivel principal: melhor equilibrio qualidade/memoria/velocidade"
+2 (Referencia),Q8_0,~8.50,Legado (8-bit),"A5",1,33%,"Referencia quase sem perda (near-lossless) quando FP16 nao couber"
+3 (Alta fidelidade),Q5_K_M,~5.70,K-quant (5-bit medio),"A5",1,33%,"Alternativa de maior qualidade quando ha folga de RAM/VRAM"
+4 (Limite degradacao),Q3_K_M,~3.90,K-quant (3-bit medio),"A5",1,33%,"Avaliar ponto onde a queda de qualidade comeca a se acentuar"
+5 (Compressao extrema),Q2_K,~2.6-3.3,K-quant (2-bit),"A5",1,33%,"Teste de degradacao extrema em dispositivos muito restritos"
+Baseline,FP16 / BF16,16.0,Sem quantizacao,"A5, A6, A7",3,100%,"Linha de base teorica (quando couber no hardware)"
+Opcional,Q6_K,~6.60,K-quant (6-bit),"A5",1,33%,"Opcional: muito proximo de Q8_0 com menor memoria"
+Opcional,Q4_0,~4.50,Legado (4-bit),"A5",1,33%,"Opcional: comparar 4-bit legado contra Q4_K_M"
+Opcional,IQ* (imatrix),~2.1-4.2,I-quant (imatrix),"A7 (imatrix)",1,33%,"Opcional: compressao agressiva com matriz de importancia"

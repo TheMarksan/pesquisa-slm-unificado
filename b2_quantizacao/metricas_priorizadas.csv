@@ -1,0 +1,7 @@
+ID,Prioridade,Categoria,Metrica,Unidade,Ferramenta_Benchmark,Referencias_OpenAccess
+M1,Alta,Qualidade em tarefas,Acuracia / Exact Match,% (maior e melhor),"MMLU, GSM8K, ARC, HellaSwag, IFEval, geracao de questoes","A1, A2, A5, A6"
+M2,Alta,Qualidade estatistica,Perplexidade (PPL),Valor numerico (menor e melhor),"WikiText-2, llama-perplexity","A5"
+M3,Alta,Recursos,Uso de memoria (RAM/VRAM + KV cache),GB ou MiB (menor e melhor),"Monitoramento de processo / GPU","A1, A2, A5"
+M4,Alta,Armazenamento,Tamanho do arquivo .gguf e compressao,GB/MiB e % reducao vs FP16,"Arquivo .gguf","A5"
+M5,Alta,Velocidade,Throughput de geracao (Decode),tokens/s (maior e melhor),"llama-bench","A1, A2, A5"
+M6,Media,Velocidade,Latencia inicial (Prefill / TTFT),ms ou tokens/s,"llama-bench","A1, A5"
